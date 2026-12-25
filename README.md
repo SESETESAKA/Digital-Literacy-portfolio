@@ -3,3 +3,5 @@ I am currently learning Digital Literacy and AI under the guidance of Mr. Duch D
 - How to use AI correctly and responsibly 
 - How AI have changed the way of living
 - AI ethics
+- Some Essentials tools of AI for productivity in school
+- How to make a great prompt for AI to gives it's best answer 
