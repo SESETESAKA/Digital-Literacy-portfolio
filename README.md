@@ -1,4 +1,4 @@
-# Hello And Wellcome to my Digital Literacy AND AI
+# Hello And Wellcome to my Digital Literacy AND AI portfolio
 ## About me
 - My name is Se Sete Saka, an 18 years old university student currently pursuing in Computer Science Major in [CADT].
 ## My Current State of Learning
